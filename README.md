@@ -315,7 +315,7 @@ http://localhost:5173
 ![reports page](image-6.png)
 
 # Github Link:
-
+https://github.com/ShreyaDevarde/AI-Based-Threat-Intelligence-Platform
 
 # Demo Link:
 https://drive.google.com/file/d/1iAjrJ-wphofBMX3-y6GVGQZrpFHb-r3t/view
